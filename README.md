@@ -55,6 +55,9 @@ Vue 3 + Vite shopping cart with multi-market support. Prices are net in EUR; the
 Env: set `VITE_VATSTACK_API_KEY` for VAT data; exchange rates use Frankfurter and require no key.
 
 
+‼️ The VatStack API key is set in the .env file. Rename the .env.example to .env and paste the API key (it is probably sent in the email)
+
+
 ⚠️ TS can't be fully implemented in App.vue due to an incorret esLint setting.
 ⚠️ Accessibility has been implemented to a basic level.
 ⚠️ I've made a mistake with locale settings, inferring them from country code. I've moved them to the markets.ts object since they require a counscious decision and research.
